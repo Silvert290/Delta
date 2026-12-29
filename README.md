@@ -1,0 +1,2 @@
+# Delta
+Politique de Confidentialité
